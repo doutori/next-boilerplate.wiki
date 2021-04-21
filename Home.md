@@ -1,11 +1,11 @@
 Next.js を利用したアプリケーション開発を行う際の個人的なボイラープレートです。
 
 ## 基本的な構成
-- Next.js
-- TypeScript
-- CSS Modules
-- Jest / Testing Library React on TS Node
-- Storybook
+- [Next.js](https://nextjs.org/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [CSS Modules](https://github.com/css-modules/css-modules)
+- [Jest](https://jestjs.io/) / [Testing Library React](https://testing-library.com/docs/react-testing-library/intro/) on TS Node
+- [Storybook](https://storybook.js.org/)
 
 ## ディレクトリ構成
 基本的に Next.js の構成を踏襲します。
@@ -15,9 +15,9 @@ Next.js を利用したアプリケーション開発を行う際の個人的な
 開発するアプリケーションに適しているものを導入してください。
 
 ### ステートマネジメント
-- ContextAPI
-- Redux + α
-- Recoil
+- [ContextAPI](https://reactjs.org/docs/context.html)
+- [Redux](https://redux.js.org/) + α
+- [Recoil](https://recoiljs.org/)
 - ...and more
 
 ### APIレスポンスのキャッシュ
