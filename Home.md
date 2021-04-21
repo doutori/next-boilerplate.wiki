@@ -10,9 +10,12 @@ Next.js を利用したアプリケーション開発を行う際の個人的な
 ## ディレクトリ構成
 基本的に Next.js の構成を踏襲します。
 
+## テスト指針
+- Atoms の UIテスト
+
 ## React エコシステム
-後述するエコシステムについては、特にボイラープレートに含めていません。  
-開発するアプリケーションに適するものを選択していく形になります。
+特に状態管理のライブラリの指定をしていません。  
+開発するアプリケーションに適しているものを導入してください。
 
 ### ステートマネジメント
 - [ContextAPI](https://reactjs.org/docs/context.html)
@@ -23,6 +26,7 @@ Next.js を利用したアプリケーション開発を行う際の個人的な
 ### APIレスポンスのキャッシュ
 - [swr](https://github.com/vercel/swr)
 - [react-query](https://github.com/tannerlinsley/react-query)
+- [use-http](https://github.com/ava/use-http)
 
 ### APIクライアント生成、型定義
 - [openapi-generator](https://github.com/OpenAPITools/openapi-generator)
