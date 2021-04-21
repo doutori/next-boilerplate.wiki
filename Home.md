@@ -30,5 +30,9 @@ Next.js を利用したアプリケーション開発を行う際の個人的な
 - [typed-rest-client](https://github.com/Microsoft/typed-rest-client)
 - [tRPC](https://trpc.io/)
 
+### API モック
+- [prism](https://github.com/stoplightio/prism)
+- [Mock Service Worker](https://mswjs.io/)
+
 ## CI / CD
 CI / CD に同様に開発体制に適したものを導入してください。
