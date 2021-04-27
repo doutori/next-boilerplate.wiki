@@ -4,7 +4,8 @@ Next.js を利用したアプリケーション開発を行う際の個人的な
 - [Next.js](https://nextjs.org/)
 - [TypeScript](https://www.typescriptlang.org/)
 - [CSS Modules](https://github.com/css-modules/css-modules)
-- [Jest](https://jestjs.io/) / [Testing Library React](https://testing-library.com/docs/react-testing-library/intro/) on TS Node
+- [Jest](https://jestjs.io/) on TS Node
+  - [Testing Library React](https://testing-library.com/docs/react-testing-library/intro/)
 - [Storybook](https://storybook.js.org/)
 
 ## ディレクトリ構成
