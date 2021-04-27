@@ -12,11 +12,12 @@ Next.js を利用したアプリケーション開発を行う際の個人的な
 基本的に Next.js の構成を踏襲します。
 
 ## コンポーネント構成
-Atomic Design に影響を受けていますが、一部（Organisms）
+Atomic Design に影響を受けていますが、一部（Organismsは省いています。）
 
 ### Atoms / Molecules
 ステートを持たない Functional なコンポーネント。  
 Molecules は複数の Atoms を内包するコンポーネントになります。
+複数の画面で利用される想定のため、基本的にメモ化する。
 
 ### Templates
 ステートを持っても良いコンポーネント。  
